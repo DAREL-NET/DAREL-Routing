@@ -1245,3 +1245,8 @@ blancvpn.company
 zoog.pro
 expressvpn.com
 vpn.maximkatz.com
+
+# IP Check - Whoer
+whoer.net
+www.whoer.net
+api.whoer.net
