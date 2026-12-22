@@ -1343,3 +1343,18 @@ check-host.net
 # Aura Wallet
 aurawallet.co
 api.aurawallet.co
+
+# Trust Wallet
+trustwallet.com
+gateway.trustwallet.com
+gateway.us.trustwallet.com
+discover-cdn.trustwallet.com
+assets-cdn.trustwallet.com
+amp.trustwallet.com
+hyperliquid.xyz
+api.hyperliquid.xyz
+asterdex.com
+tapi.asterdex.com
+iconaves.com
+www.iconaves.com
+api.commonservice.io
