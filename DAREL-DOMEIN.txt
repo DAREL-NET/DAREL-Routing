@@ -1250,3 +1250,7 @@ vpn.maximkatz.com
 whoer.net
 www.whoer.net
 api.whoer.net
+
+# Messenger - Viber
+viber.com
+vbcdn.net
