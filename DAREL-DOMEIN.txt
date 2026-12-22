@@ -1254,3 +1254,12 @@ api.whoer.net
 # Messenger - Viber
 viber.com
 vbcdn.net
+explore-screen.cdn.viber.com
+share.cdn.viber.com
+dl-media.viber.com
+explore.api.viber.com
+clients-content.viber.com
+fast.viber.com
+content.cdn.viber.com
+abff.viber.com
+aloha46.viber.com
