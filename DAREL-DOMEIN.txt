@@ -1263,3 +1263,79 @@ fast.viber.com
 content.cdn.viber.com
 abff.viber.com
 aloha46.viber.com
+
+# Messenger - KakaoTalk
+kakao.com
+kakaocdn.net
+onkakao.net
+talk-pilsner.kakao.com
+katalk.kakao.com
+serv.ds.kakao.com
+ticket-loco.kakao.com
+open.kakaocdn.net
+p.kakaocdn.net
+t1.kakaocdn.net
+chat.kakaocdn.net
+lk.kakaocdn.net
+aem-kakao-collector.onkakao.net
+
+# Python - PyPI
+pypi.org
+www.pypi.org
+test.pypi.org
+upload.pypi.org
+pythonhosted.org
+files.pythonhosted.org
+
+# GitHub Additional
+githubusercontent.com
+objects.githubusercontent.com
+release-assets.githubusercontent.com
+avatars.githubusercontent.com
+pkg-containers.githubusercontent.com
+uploads.github.com
+ghcr.io
+
+# Fandom
+fandom.com
+www.fandom.com
+wikia.nocookie.net
+
+# Nextcloud
+nextcloud.com
+www.nextcloud.com
+
+# Google Additional
+gvt1.com
+
+# Pixiv
+pixiv.net
+www.pixiv.net
+pximg.net
+i.pximg.net
+s.pximg.net
+
+# Opera Extensions
+addons.opera.com
+
+# 4PDA
+4pda.to
+www.4pda.to
+4pda.ru
+www.4pda.ru
+app.4pda.to
+appbk.4pda.to
+cs.4pda.to
+static.4pda.to
+api.4pda.to
+4pda.ws
+cs15f3b.4pda.ws
+cs14b2f.4pda.ws
+
+# IP Diagnostic Services
+ip-api.com
+check-host.net
+
+# Ukraine Domains
+.ua
+.xn--j1amh
