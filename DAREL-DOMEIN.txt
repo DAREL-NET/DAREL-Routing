@@ -1339,3 +1339,7 @@ check-host.net
 # Ukraine Domains
 .ua
 .xn--j1amh
+
+# Aura Wallet
+aurawallet.co
+api.aurawallet.co
