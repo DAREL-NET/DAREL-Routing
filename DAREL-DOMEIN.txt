@@ -1358,3 +1358,9 @@ tapi.asterdex.com
 iconaves.com
 www.iconaves.com
 api.commonservice.io
+
+# Dyxless
+dyxless.im
+
+# Sherlock Report
+sherlock-report.ai
