@@ -1364,3 +1364,11 @@ dyxless.im
 
 # Sherlock Report
 sherlock-report.ai
+
+# Trust Wallet - Additional Services
+twnodes.com
+aion.twnodes.com
+aeternity.twnodes.com
+api.rail.tech
+pulse.walletconnect.org
+s2.coinmarketcap.com
